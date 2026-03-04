@@ -8,6 +8,7 @@ Kaynak kodlar public değildir.
 ---
 ## Projeler
 
+- bot-machine-learning
 - bot-backend 
 - bot-dashboard-frontend
 - botForCrypto
