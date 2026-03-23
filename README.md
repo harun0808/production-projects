@@ -8,6 +8,7 @@ Kaynak kodlar public değildir.
 ---
 ## Projeler
 
+- transactions-web 
 - bot-machine-learning
 - bot-backend 
 - bot-dashboard-frontend
